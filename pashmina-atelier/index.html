@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24170f">
+  <meta name="description" content="Temukan koleksi pashmina viscose dan ceruty dengan pilihan warna cantik. Pesan mudah melalui WhatsApp.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self'; style-src 'self' https://cdn.jsdelivr.net https://fonts.googleapis.com; img-src 'self' data: https://lozy.id https://down-id.img.susercontent.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; upgrade-insecure-requests">
+  <title>Pashmina Atelier — Cerita di Setiap Seduhan</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="Pashmina Atelier, beranda">
+        <span class="brand-mark" aria-hidden="true">PA</span>
+        <span><strong>PASHMINA ATELIER</strong><small>SCARF STUDIO</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Buka menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#produk">Koleksi Pashmina</a>
+        <a href="#cerita">Tentang Kami</a>
+        <a href="#proses">Pilihan Bahan</a>
+        <button class="nav-order" type="button" data-open-checkout>Pesan Sekarang <span aria-hidden="true">↗</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> PASHMINA PILIHAN UNTUK GAYA SEHARI-HARI</p>
+        <h1>Temukan gaya<br>lewat <em>pilihanmu.</em></h1>
+        <p class="hero-copy">Lengkapi penampilanmu dengan pashmina pilihan berbahan viscose dan ceruty. Nyaman dipadukan untuk aktivitas harian maupun momen spesial.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#produk">Lihat Koleksi <span>→</span></a>
+          <a class="text-link" href="#cerita">Kenali koleksi kami <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✦</span><span><strong>Pilihan bahan</strong><small>Viscose & Ceruty</small></span></div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Pashmina viscose warna beige dikenakan model">
+        <div class="hero-image"></div>
+        <div class="hero-stamp"><span>2</span><small>PILIHAN<br>BAHAN</small></div>
+        <div class="image-caption">VISCOSE · CERUTY</div>
+      </div>
+      <div class="hero-bottom"><span>01 — 04</span><span class="hero-line"></span><span>SIMPLE LOOK, ELEGANT FEEL</span></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Keunggulan koleksi">
+      <div><span>✳</span><p><strong>Dua pilihan bahan</strong><small>Viscose dan ceruty</small></p></div>
+      <div><span>◷</span><p><strong>Pilihan warna</strong><small>Warna untuk gayamu</small></p></div>
+      <div><span>♧</span><p><strong>Mudah dipadukan</strong><small>Untuk berbagai suasana</small></p></div>
+    </section>
+
+    <section class="section products-section" id="produk">
+      <div class="section-heading">
+        <div><p class="eyebrow">KOLEKSI PILIHAN</p><h2>Pashmina untuk setiap <em>gaya.</em></h2></div>
+        <p>Pilih bahan yang sesuai dengan kenyamanan dan tampilan yang kamu inginkan. Tersedia dua koleksi utama: viscose dan ceruty.</p>
+      </div>
+      <div class="catalog-tools">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Cari bahan atau warna pashmina..." autocomplete="off"></label>
+        <div class="filter-group" role="group" aria-label="Filter jenis kopi">
+          <button class="filter-btn active" type="button" data-filter="Semua">Semua</button>
+          <button class="filter-btn" type="button" data-filter="Viscose">Viscose</button>
+          <button class="filter-btn" type="button" data-filter="Ceruty">Ceruty</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>Produk belum ditemukan. Coba kata kunci atau bahan lain, ya.</p>
+    </section>
+
+    <section class="story-section" id="cerita">
+      <div class="story-photo" role="img" aria-label="Pashmina ceruty dengan tekstur kain lembut"></div>
+      <div class="story-copy">
+        <p class="eyebrow">DETAIL YANG MEMBUAT BERBEDA</p>
+        <h2>Bahan yang tepat,<br>gaya yang jadi <em>ceritamu.</em></h2>
+        <p>Kami menghadirkan pashmina dengan dua karakter bahan yang bisa kamu pilih sesuai selera. Viscose dikenal dengan sentuhan lembut dan jatuh yang nyaman, sedangkan ceruty memiliki tampilan flowy dengan tekstur khas.</p>
+        <a class="text-link" href="#proses">Lihat karakter bahan <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section process-section" id="proses">
+      <div class="section-heading process-heading">
+        <div><p class="eyebrow">PILIH SESUAI KEBUTUHAN</p><h2>Temukan bahan yang <em>pas.</em></h2></div>
+        <p>Kenali karakter umum masing-masing bahan sebelum menentukan pilihan pashmina favoritmu.</p>
+      </div>
+      <div class="process-grid">
+        <article><span>01</span><div class="process-icon">♧</div><h3>Viscose yang lembut</h3><p>Karakter kain terasa lembut dan nyaman untuk dipakai sehari-hari.</p></article>
+        <article><span>02</span><div class="process-icon">◉</div><h3>Ceruty yang flowy</h3><p>Tampilan jatuh dan ringan memberi kesan anggun pada berbagai gaya.</p></article>
+        <article><span>03</span><div class="process-icon">▤</div><h3>Warna mudah dipadukan</h3><p>Pilih warna netral atau warna favorit untuk melengkapi outfit kamu.</p></article>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <p class="eyebrow">TEMUKAN WARNA FAVORITMU</p>
+      <h2>Gaya sederhana jadi istimewa<br>dengan pashmina yang <em>tepat.</em></h2>
+      <button class="btn btn-light" type="button" data-open-checkout>Pesan lewat WhatsApp <span>↗</span></button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#beranda"><span class="brand-mark">PA</span><span><strong>PASHMINA ATELIER</strong><small>SCARF STUDIO</small></span></a>
+    <p>Pilihan pashmina viscose dan ceruty untuk melengkapi gayamu.</p>
+    <span class="copyright">© <span id="year"></span> Pashmina Atelier</span>
+  </footer>
+
+  <div class="cart-dock" id="cartDock" hidden>
+    <div><span class="cart-count" id="cartCount">0</span><span> produk dipilih</span><strong id="cartTotal">Rp0</strong></div>
+    <button type="button" class="btn btn-primary" data-open-checkout>Lanjut Pesan <span>→</span></button>
+  </div>
+
+  <div class="modal-backdrop" id="checkoutModal" hidden>
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" id="closeModal" aria-label="Tutup">×</button>
+      <p class="eyebrow">PESANAN KAMU</p>
+      <h2 id="modalTitle">Lanjut ke <em>WhatsApp.</em></h2>
+      <div id="orderSummary" class="order-summary"></div>
+      <label class="field-label" for="buyerName">Nama pemesan</label>
+      <input class="form-field" id="buyerName" maxlength="60" autocomplete="name" placeholder="Nama kamu">
+      <label class="field-label" for="sellerPhone">Nomor WhatsApp toko</label>
+      <input class="form-field" id="sellerPhone" inputmode="numeric" maxlength="16" placeholder="Contoh: 6281234567890">
+      <p class="field-hint">Masukkan nomor WhatsApp bisnis Pashmina Atelier (kode negara 62, tanpa tanda + atau spasi). Nomor disimpan hanya di perangkat ini.</p>
+      <button class="btn btn-primary modal-submit" id="sendOrder" type="button">Buat Pesan WhatsApp <span>↗</span></button>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
